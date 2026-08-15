@@ -1,3 +1,5 @@
+
+
 # QtDrawRegion - Qt图像ROI绘制工具
 
 ## 项目介绍
@@ -91,8 +93,6 @@ BaseItem (抽象基类)
   - Qt Core
   - Qt GUI
   - Qt Widgets
-  - Qt OpenGL
-  - Qt Concurrent
 
 ## 编译与运行
 
